@@ -7,7 +7,7 @@ From a corner filled by numerous such beings encircling a table shouts can be he
 
 "Perhaps in that state you'd have a better chance at creating sustainable constants!" 
 
-"THAT'S IT! ALL OF YOU. TOMORROW. WHICHEVER MAKES THE BEST UNIVERSE GETS TO PUNCH THE OTHER TEAM IN THE FACE!"
+"THAT'S IT! ALL OF YOU. TOMORROW. WHICHEVER SIDE MAKES THE BEST UNIVERSE GETS TO PUNCH THE OTHER TEAM IN THE FACE!"
 
 And thus begun the old traditional sport of [INSERT NAME HERE], a ruthless competition between gods about who can create the best universe! 
 
