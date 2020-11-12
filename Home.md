@@ -11,4 +11,4 @@ From a corner filled by numerous such beings encircling a table shouts can be he
 
 And thus begun the old traditional sport of [INSERT NAME HERE], a ruthless competition between gods about who can create the best universe! 
 
-Come on and test your cosmo-creatiology skills! See what you can remember from the Academy! Put an end to all of the _intelligent_ design talks!
+Come on and test your cosmo-creatology skills! See what you can remember from the Academy! Put an end to all of the _intelligent_ design talks!
