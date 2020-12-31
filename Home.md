@@ -9,6 +9,6 @@ From a corner filled by numerous such beings encircling a table shouts can be he
 
 "THAT'S IT! ALL OF YOU. TOMORROW. WHICHEVER SIDE MAKES THE BEST UNIVERSE GETS TO PUNCH THE OTHER TEAM IN THE FACE!"
 
-And thus begun the old traditional sport of [INSERT NAME HERE], a ruthless competition between gods about who can create the best universe! 
+And thus begun the old traditional sport of Cosmogon, a ruthless competition between gods about who can create the best universe! 
 
-Come on and test your cosmo-creatology skills! See what you can remember from the Academy! Put an end to all of the _intelligent_ design talks!
+Come on and test your cosmogony skills! See what you can remember from the Academy! Put an end to all of the _intelligent_ design talks!
